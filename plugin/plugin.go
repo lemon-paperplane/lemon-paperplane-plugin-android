@@ -1,4 +1,4 @@
-// Package android 是 Lemon Paperplane 的安卓插件：在 Gradle 工程里识别安卓应用子工程，
+// Package android 是 LemonPaperplane 的安卓插件：在 Gradle 工程里识别安卓应用子工程，
 // 静态解析 build.gradle(.kts)，检查 Android SDK，选设备 / 启动模拟器，经 gradle 插件安装，
 // 再由插件自带的运行器启动应用、跟踪 logcat、停止时 force-stop。
 package android

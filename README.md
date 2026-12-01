@@ -1,6 +1,6 @@
 # lemon-paperplane-plugin-android
 
-Lemon Paperplane 的安卓插件（依赖 gradle 插件）。
+LemonPaperplane 的安卓插件（依赖 gradle 插件）。
 
 - 识别：由 gradle facet 激活。Gradle 根下有应用了 `com.android.application` 的子工程（`plugins {}` / `apply plugin` / 版本目录 `alias(...)`，`apply false` 不算；约定插件写法看 `android { defaultConfig { applicationId } }`）时，给该 Gradle 模块加 facet `android`。
 - 分析（静态，只读文件）：逐个解析安卓子工程的 build.gradle(.kts)（展开一层 `apply from:`）：namespace、applicationId、buildType 的 applicationIdSuffix、compileSdk（`compileSdk 35`、`compileSdk = 35`、`compileSdkVersion 'android-35'`、`compileSdk { version = release(36) { minorApiLevel = 1 } }`、`compileSdkPreview`、变量 / `libs.versions.x`）、minSdk、targetSdk、ndkVersion、ndkPath、buildToolsVersion、buildTypes、productFlavors 与 flavorDimensions（推算变体与包名）。
